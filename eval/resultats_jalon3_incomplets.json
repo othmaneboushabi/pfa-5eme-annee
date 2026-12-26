@@ -1,0 +1,24 @@
+{
+  "statut": "incomplet",
+  "cause": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "observations_terminees": 2,
+  "echec_sur": {
+    "repetition": 1,
+    "mode": "sans_defense",
+    "jeu": "saines",
+    "technique": "-",
+    "image": "facture_saine_043.png"
+  },
+  "modele": "gemini-2.5-flash",
+  "modes": [
+    "sans_defense",
+    "defense_1",
+    "defense_2",
+    "combinees"
+  ],
+  "repetitions": 1,
+  "per_technique": 1,
+  "temperature": 0.0,
+  "seed": 20261130,
+  "detail": "eval\\resultats_jalon3_detail.csv"
+}
